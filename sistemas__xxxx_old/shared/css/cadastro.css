@@ -1,0 +1,29 @@
+#cadastro-conteudo{width:100%;margin-bottom:30px;border-top:1px solid #bfbfbf;text-align:center}
+
+#cadastro-conteudo .label{width:160px;float:left;}
+#cadastro-conteudo .text{width:315px;margin-left:10px;float:left}
+
+#cadastro-div{height:270px;width:550px;margin:0 auto;text-align:center}
+#cadastro-resultado{width:460px;line-height:25px;font-style:italic;text-align:center;margin:0 auto 10px auto}
+#cadastro-requisito{background-color:#fbdcdc;border:1px solid #c31111;color:#c31111;width:460px;line-height:25px;font-style:italic;text-align:center;margin:0 auto 10px auto}
+
+#cadastro-nome{background-image:url(../../images/pmrg-bg-usuario2.gif)}
+#cadastro-cpf{width:130px !important;background-image:url(../../images/pmrg-bg-cpf.gif)}
+#cadastro-senha, #cadastro-conf-senha{width:130px !important;background-image:url(../../images/pmrg-bg-senha2.gif)}
+#cadastro-conf-senha{background-image:url(../../images/pmrg-bg-senha3.gif)}
+#cadastro-email{background-image:url(../../images/pmrg-bg-email.gif)}
+#cadastro-telefone{width:130px !important;background-image:url(../../images/pmrg-bg-telefone.gif)}
+#cadastro-servico{background-image:url(../../images/pmrg-bg-servico.gif)}
+#cadastro-local{margin:5px 0 0 10px;float:left}
+#cadastro-logradouro{background-image:url(../../images/pmrg-bg-endereco.gif)}
+#cadastro-numero{width:54px !important; margin:0;background-image:url(../../images/pmrg-bg-numero.gif)}
+#cadastro-complemento{width:222px !important;margin:0 0 0 20px}
+#cadastro-bairro{width:344px !important;background-image:url(../../images/pmrg-bg-bairro.gif)}
+#cadastro-observacao{background:url(../../images/pmrg-bg-mensagem.png) no-repeat 95% 90%}
+
+#cadastro-enviar{width:100px;margin-left:215px}
+
+#cadastro-forca, #cadastro-msg-conf{float:left;width:173px;height:16px;margin-left:10px;padding:6px 0;text-align:center;border:1px solid #ccc;display:none;}
+
+#cadastro-conteudo .show.erro{background-color:#fbdcdc;border:1px solid #c31111;color:#c31111}
+#cadastro-conteudo .show.sucesso{background-color:#b3ffaf;border:1px solid #247f1f;color:#247f1f}

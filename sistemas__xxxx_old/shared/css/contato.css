@@ -1,0 +1,18 @@
+#contato-conteudo{width:100%;margin-bottom:30px;border-top:1px solid #bfbfbf;text-align:center}
+
+#contato-conteudo .label{float:left;width:160px}
+#contato-conteudo .text{width:315px;margin-left:10px;float:left}
+#contato-conteudo .textarea{width:332px;margin-left:10px;float:left}
+
+#contato-nome{background-image:url(../../images/pmrg-bg-nome.gif)}
+#contato-email{background-image:url(../../images/pmrg-bg-email.gif)}
+#contato-mensagem{background:url(../../images/pmrg-bg-mensagem.png) no-repeat 95% 90%}
+#contato-enviar{width:100px;margin-left:215px}
+
+#contato-form{height:270px;width:550px;margin:0 auto;text-align:center}
+#contato-aviso{text-align:center}
+
+/*#contato-resultado{width:460px;height:25px;line-height:25px;text-align:center;background-color:#fbdcdc;border:1px solid #c31111;font-style:italic;color:#c31111;margin:0 auto 10px auto}*/
+#contato-resultado{width:460px;line-height:25px;font-style:italic;text-align:center;margin:0 auto 10px auto}
+#contato-conteudo .show.erro{background-color:#fbdcdc;border:1px solid #c31111;color:#c31111}
+#contato-conteudo .show.sucesso{background-color:#b3ffaf;border:1px solid #247f1f;color:#247f1f}

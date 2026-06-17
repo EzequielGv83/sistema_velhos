@@ -1,0 +1,17 @@
+.clr{clear:both}
+.clr-r{clear:right}
+.clr-l{clear:left}
+.flt-r{float:right}
+.flt-l{float:left}
+.b{font-weight:bold}
+.i{font-style:italic}
+.u{text-decoration:underline}
+.align-left{text-align:left}
+.align-center{text-align:center}
+.align-right{text-align:right}
+.align-justify{text-align:justify}
+.small-caps{font-variant:small-caps}
+.d-block{display:block}
+.d-none{display:none}
+.zoom{cursor:url(../../images/zoomin.cur), pointer !important}
+label{cursor:pointer}

@@ -1,0 +1,115 @@
+Signature-Version: 1.0
+Created-By: 1.4.2_12 (Sun Microsystems Inc.)
+SHA1-Digest-Manifest: SA7O4HuLytd+Vj57HywiINoweyE=
+
+Name: gnu/rfb/Hextile$Tile.class
+SHA1-Digest: aqLFjXz2R2y+iZXgkh8nNYGYarc=
+
+Name: gnu/rfb/server/RFBServer.class
+SHA1-Digest: xiOiLRLubwS/kmOk6vKOX14Pdg4=
+
+Name: gnu/rfb/Rect.class
+SHA1-Digest: XQCwfrnQDip/uaQoyekGzNeiqPs=
+
+Name: gnu/rfb/RRE.class
+SHA1-Digest: Wd3HjndDYmpt3+ZIQOYfs9jAo74=
+
+Name: gnu/rfb/Raw.class
+SHA1-Digest: 75HJQ4TlchNMzd1hZg5sxBm7H70=
+
+Name: gnu/rfb/Hextile.class
+SHA1-Digest: v6BfRIHvXIn+wrdP6+U9mva8A6I=
+
+Name: gnu/rfb/server/RFBClients.class
+SHA1-Digest: +ewf+NSN6h6Y7DkyIi8k4sUSA68=
+
+Name: gnu/rfb/Hextile$SubRect.class
+SHA1-Digest: p+nYGNNfv93uu2/UQeJlWjMRlmM=
+
+Name: gnu/logging/VLogger.class
+SHA1-Digest: CgqJBGj3XYfj6ECk4f/vFcsXGIo=
+
+Name: gnu/rfb/server/RFBHost.class
+SHA1-Digest: hvGur57aflUtWTfw6i+s9ufUEE0=
+
+Name: GSVNCJ$1.class
+SHA1-Digest: HgU+wvB2bAvW7dcHNqJJtFA4ojg=
+
+Name: gnu/rfb/server/RFBSocket$UpdateRequest.class
+SHA1-Digest: /mhrcJdaJl2BBDmUvCpxck9+IWg=
+
+Name: com/gotoservers/client/LogPanel.class
+SHA1-Digest: LPp7VqOaZh/xyeFf73RS4SmLyiI=
+
+Name: gnu/rfb/CopyRect.class
+SHA1-Digest: wsWAKgSABNYSCwNnawfSeTsRR1s=
+
+Name: gnu/vnc/awt/VNCEvents$1.class
+SHA1-Digest: GwgMLVfOHEpZKjqumNnIQQYvn8g=
+
+Name: gnu/rfb/PixelFormat.class
+SHA1-Digest: rUyW3OCEWkFDAtm0pUjAnARyEmk=
+
+Name: GSVNCJ$2.class
+SHA1-Digest: AaaF3c66JMFj5veKHfITPh4ywaE=
+
+Name: gnu/rfb/keysym.class
+SHA1-Digest: DE/9hFszsMCAy4kC2sp/c29ahxw=
+
+Name: gnu/vnc/VNCServer.class
+SHA1-Digest: VSy5H48ASqpiMSfbO32BV83lbvA=
+
+Name: gnu/rfb/CoRRE.class
+SHA1-Digest: JtB77w2+Hb5GdbaEo7lmxjW5cUs=
+
+Name: gnu/rfb/rfb.class
+SHA1-Digest: 6YC4fxgJNnVVQTGJ22kwJQizmus=
+
+Name: gnu/rfb/server/DesCipher.class
+SHA1-Digest: Q7DEWHGnYT6uFpQvH+cK5scFwBQ=
+
+Name: gnu/rfb/Colour.class
+SHA1-Digest: veF8TFHSbV8KvjOexkQqnzXV12M=
+
+Name: gnu/rfb/server/DefaultRFBAuthenticator.class
+SHA1-Digest: ANuKlSt4dMpR0t9Qxo2ax9p7bbA=
+
+Name: gnu/rfb/RRE$SubRect.class
+SHA1-Digest: V9KZgLkzixsu44YuPjpWrOWACNg=
+
+Name: gnu/rfb/KeyCode.class
+SHA1-Digest: WjZ+d47mAwivgYUl8dgO/L8l4fY=
+
+Name: GSVNCJ.class
+SHA1-Digest: hVwyUdXgyPz9+33AVkvQn21B5To=
+
+Name: gnu/rfb/server/RFBClient.class
+SHA1-Digest: vd3abmiZZaD3SJFgvfXL27L1wAI=
+
+Name: gnu/rfb/server/RFBSocket.class
+SHA1-Digest: K4F9HQY0S0G9C8ZIW2eTxwW3fm4=
+
+Name: gnu/rfb/server/NoAuthenticator.class
+SHA1-Digest: dcEZU15VoDxGDDDr6WIKEWNWIYY=
+
+Name: com/gotoservers/client/VNCRobot.class
+SHA1-Digest: PQYTop6yDdXHlfjugR51BlB9K9s=
+
+Name: gnu/rfb/server/RFBAuthenticator.class
+SHA1-Digest: 1CuiWHoxLGoTQ2P4fD1y98ihwCs=
+
+Name: gnu/vnc/awt/VNCEvents$State.class
+SHA1-Digest: JlLwqGdfK/Lb0pEnQRnHmNMBP3A=
+
+Name: GSVNCJ$3.class
+SHA1-Digest: xQtUb56IWoBOuZ0KQpEk3ChW54w=
+
+Name: gnu/rfb/CoRREStub.class
+SHA1-Digest: D+7b3pnKlwzr96X/ctPSQlgNmmg=
+
+Name: com/gotoservers/client/RobotClient.class
+SHA1-Digest: 30Q+z61Y4JTOQiqWAXxfyN/eTtA=
+
+Name: gnu/vnc/awt/VNCEvents.class
+SHA1-Digest: o+UlKgWvtOfUHIskPSgGKm4psys=
+

@@ -1,0 +1,7 @@
+(le no maximo 99 caracteres)
+translate.google.com/translate_tts?tl=pt&q=teste
+
+https://sites.google.com/site/readtextextension/home/applications-on-the-web
+http://www.masnun.me/2009/12/14/googles-text-to-speech-api-a-php-wrapper-class.html
+http://www.jtalkplugin.com/
+http://chachakawooka.com/blog/cckw-text-to-speech-api/

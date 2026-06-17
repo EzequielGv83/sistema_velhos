@@ -1,0 +1,13 @@
+#entrada-conteudo{width:100%;margin-bottom:30px;border-top:1px solid #bfbfbf;text-align:center}
+
+#entrada-conteudo .label{float:left;width:160px}
+#entrada-conteudo .text{width:315px;margin-left:10px;float:left}
+#entrada-conteudo .textarea{width:332px;margin-left:10px;float:left}
+
+#entrada-form-enviar{width:100px;margin-left:215px}
+
+#entrada-form{/*height:270px*/;width:550px;margin:0 auto;text-align:center}
+
+#entrada-resultado{width:460px;line-height:25px;font-style:italic;text-align:center;margin:0 auto 10px auto}
+#entrada-conteudo .show.erro{background-color:#fbdcdc;border:1px solid #c31111;color:#c31111}
+#entrada-conteudo .show.sucesso{background-color:#b3ffaf;border:1px solid #247f1f;color:#247f1f}

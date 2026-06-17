@@ -1,0 +1,36 @@
+.clr{clear:both !important}
+.error {color:#C40000; font-size:11px; font-weight:bold;}
+
+.form td {padding:3px;text-align:left;}
+.form td.editor {font-size:9px;}
+.form td.label {width:150px;text-align:right;}
+
+.form-padrao, .form input[type=text], .form input[type=file], .form select, .form input[type=password] { width: 300px; padding:2px 5px; border-top:1px solid #AFAFAF; border-left:1px solid #AFAFAF; border-bottom:1px solid #CDCDCD; border-right:1px solid #CDCDCD; }
+
+.buttonSubmit, .buttonSubmitHovered {width:auto;height:28px;color:#000;font-weight:bold;padding:2px;background:url(../../images/btn/button_bg.gif) repeat-x left top;cursor:pointer;border:none;}
+.buttonSubmitHovered {background-position:left bottom;color:#fff}
+.buttonImg {vertical-align:top;}
+
+* {font-family: Tahoma, Verdana, Helvetica;font-size:11px;}
+
+fieldset { margin:0 auto; margin-bottom: 10px; border: 1px #ccc solid; padding: 10px; }
+legend   { color: #000; font-weight: bold; }
+legend img { }
+legend b { left:5px; position:relative; top:-11px; font-size:13px; background-color: #FFF; padding-right: 10px; }
+
+body { margin:0; text-align:center}
+
+.hidden{display:none}
+.show{display:block}
+
+#janela-alterar-senha{position:absolute;top:0;left:0;z-index:99;display:none;background-color:#fff;border:4px solid #bebebe}
+#janela-alterar-senha-mg{margin:10px;text-align:center}
+#janela-alterar-senha label{width:68px;text-align:right;display:block;float:left;margin:0 5px 5px 0;height:16px;line-height:16px}
+#janela-alterar-senha .input{float:left;border:1px solid #afafaf;padding:2px 5px;width:100px}
+#janela-alterar-senha .button{margin-top:5px;width:70px;cursor:pointer}
+.clr{clear:both}
+
+#login             	{width:400px;margin:0 auto;text-align:center;padding-bottom:100px;}
+#login #erro    	{padding-top:220px;color:#FD5800;font-weight:bold;}
+#login #acessar 	{text-align:right;margin:5px;}
+

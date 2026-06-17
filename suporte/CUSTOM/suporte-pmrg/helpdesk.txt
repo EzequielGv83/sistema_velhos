@@ -1,0 +1,73 @@
+[TITLE]
+Conexão ao suporte remoto PMRG
+
+[HOST]
+Atendimento 01
+-connect 192.168.98.11:5900 -noregistry
+[HOST]
+Atendimento 02
+-connect 192.168.98.12:5900 -noregistry
+[HOST]
+Atendimento 03
+-connect 192.168.98.13:5900 -noregistry
+[HOST]
+Atendimento 04
+-connect 192.168.98.14:5900 -noregistry
+[HOST]
+Atendimento 05
+-connect 192.168.98.15:5900 -noregistry
+
+[TEXTTOP]
+Clique duas vezes para iniciar a conexão
+
+[TEXTMIDDLE]
+Antes de iniciar a conexão
+
+[TEXTBOTTOM]
+entre em contato com o setor de suporte.
+
+[TEXTRTOP]
+Suporte remoto PMRG
+
+[TEXTRMIDDLE]
+Ligue 3233-8440 ou ramal 8440
+
+[TEXTRBOTTOM]
+
+
+[TEXTBUTTON]
+Mais informações
+
+[WEBPAGE]
+http://192.168.0.15./remoto
+
+[TEXTCLOSEBUTTON]
+Cancelar
+
+
+[BALLOON1TITLE]
+Estabelecendo conexão ...
+
+[BALLOON1A]
+Caso não consiga conectar em 5 minutos,
+
+[BALLOON1B]
+este programa irá se remover
+
+[BALLOON1C]
+automaticamente de seu computador.
+
+[BALLOON2TITLE]
+Conexão estabelecida.
+
+[BALLOON2A]
+Atenção, seu computador está remotamente visível
+
+[BALLOON2B]
+Você pode cancelar a conexão a qualquer momento
+
+[BALLOON2C]
+clicando no botão fechar.
+
+[WEBPAGE]
+http://192.168.0.15/remoto

@@ -1,0 +1,1 @@
+<?php echo $GLOBALS['_OPTION']['buffer'];?>

@@ -1,0 +1,20 @@
+#localizar-conteudo{width:100%;margin-bottom:30px;border-top:1px solid #bfbfbf;text-align:center}
+
+#localizar-conteudo .label{float:left; width:160px}
+#localizar-conteudo .text{width:315px; margin-left:10px; float:left}
+#localizar-conteudo .textarea{width:332px; margin-left:10px; float:left}
+
+#localizar-form-numero{width:60px!important;}
+#localizar-form-ano{width:40px!important;}
+#localizar-form-op_ano{width:55px!important; padding-left:5px; margin-left:10px!important;}
+#localizar-form-nome{width:230px/*278px*/!important; background-image:url(../../images/pmrg-bg-usuario2.gif)}
+#localizar-form-cpf_cnpj{width:130px!important; background-image:url(../../images/pmrg-bg-cpf.gif)}
+
+/*#localizar-form-{width:px;}*/
+#localizar-form-enviar{width:100px;margin-left:215px}
+
+#localizar-form{/*height:270px*/;width:550px;margin:0 auto;text-align:center}
+
+#localizar-resultado{width:460px;line-height:25px;font-style:italic;text-align:center;margin:0 auto 10px auto}
+#localizar-conteudo .show.erro{background-color:#fbdcdc;border:1px solid #c31111;color:#c31111}
+#localizar-conteudo .show.sucesso{background-color:#b3ffaf;border:1px solid #247f1f;color:#247f1f}

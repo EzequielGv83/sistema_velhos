@@ -1,0 +1,144 @@
+
+/*/////////////////////////// - MODULES - ////////////////////////////////////*/
+
+/***** Module - Barra *****/
+#barra-pmrg{width:100%;height:54px;background:url(../../images/pmrg-barra-bg.gif) repeat-x;text-align:center}
+#barra-pmrg-centro{width:578px;height:54px;margin:0 auto}
+#barra-pmrg-logo{width:197px;height:54px;float:left;display:none}
+#barra-pmrg-select{width:272px;height:54px;float:left}
+#barra-pmrg-select select{width:228px;height:21px;border:1px solid #cbced7;margin:16px 0 0 10px;float:left}
+#barra-pmrg-select input{width:22px;height:22px;margin:15px 8px 0 0;float:right}
+#barra-pmrg-destaques{width:306px;height:54px;float:left}
+#barra-pmrg-destaques ul li{width:70px;height:40px;float:left;border:1px solid #c8c8c8;margin:5px 2px;background-color:#c8c8c8}
+#barra-pmrg-destaques ul li a{display:block;width:70px;height:40px;font:normal normal bold 12px Arial,Helvetica,sans-serif;color:#000;text-decoration:none;text-align:center;line-height:20px}
+#barra-pmrg-destaques ul li.destaque-verde{background:url(../../images/pmrg-barra-destaque-verde.gif) repeat-x}
+#barra-pmrg-destaques ul li.destaque-verde a{color:#fff}
+#barra-pmrg-destaques ul li.destaque-verde a:hover{background-color:#1a984d}
+#barra-pmrg-destaques ul li.destaque-laranja{background:url(../../images/pmrg-barra-destaque-laranja.gif) repeat-x}
+#barra-pmrg-destaques ul li.destaque-laranja a{color:#000}
+#barra-pmrg-destaques ul li.destaque-laranja a:hover{background-color:#e67419}
+#barra-pmrg-destaques ul li.destaque-azul{background:url(../../images/pmrg-barra-destaque-azul.gif) repeat-x}
+#barra-pmrg-destaques ul li.destaque-azul a{color:#000}
+#barra-pmrg-destaques ul li.destaque-azul a:hover{background-color:#3088ed}
+#barra-pmrg-destaques ul li.destaque-branco{background:url(../../images/pmrg-barra-destaque-branco.gif) repeat-x}
+#barra-pmrg-destaques ul li.destaque-branco a{color:#bc0000}
+#barra-pmrg-destaques ul li.destaque-branco a:hover{background-color:#e4e4e4}
+/*@@@@ Module - Barra @@@@*/
+
+
+/***** Module - Cabeçalho *****/
+#cabecalho{width:100%;height:150px;border-bottom:5px solid #004f86;background:url(../../images/pmrg-cabecalho-bg.gif) repeat-x}
+#cabecalho-logo{width:197px;height:150px;float:left;background:url(../../images/pmrg-cabecalho-logo.jpg) no-repeat;border-right:3px solid #004f86}
+#cabecalho-foto{width:571px;height:150px;float:left}/*width:648px;*/
+#cabecalho-foto img{width:571px;height:150px}/*width:648px;*/
+#cabecalho-foto-legenda{width:561px;height:20px;line-height:20px;font-size:13px;color:#fff;font-weight:bold;margin-top:-23px;text-align:right}/*width:638px;*/
+#cabecalho-extra{width:100%;height:150px;background:url(../../images/pmrg-cabecalho-bg-extra.gif) no-repeat 795px 0}/*870px 0*/
+#cabecalho-paginas{width:24px;height:150px;float:left;background-color:#fff}
+#cabecalho-paginas ul{margin-top:2px}
+#cabecalho-paginas ul li{color:#84c225;background-color:#e9e9e9;width:20px;height:20px;line-height:20px;text-align:center;cursor:pointer;font-weight:bold;font-size:10px;margin:1px 0 0 2px}
+#cabecalho-paginas ul li.selected{color:#e9e9e9;background-color:#84c225;cursor:default}
+#cabecalho-foto .container-foto{position:absolute;width:648px;height:150px;display:none}
+#cabecalho-foto .selected{z-index:2;display:block}
+/*@@@@ Module - Cabeçalho @@@@*/
+
+
+/***** Module - Login *****/
+#barra-login{float:left;}
+#login-componente{float:left;margin-left:3px;margin-top:11px;line-height:10px;}
+#login-componente h6{height:15px;}
+#login-usuario{width:114px !important;background-image:url(../../images/pmrg-bg-cpf.gif)}
+#login-senha{width:70px !important; margin:0;background-image:url(../../images/pmrg-bg-senha2.gif)}
+h6 a{font-size:9px !important;}
+h6 a:hover{font-size:9px !important;}
+
+#barra-pessoa-menu{margin:0px; border:0px;}
+#barra-pessoa-itemMenu{float:left;height:30px;padding-left:17px;background-image:url(../../images/pmrg-barra-pessoa-itemMenu-esq.gif);background-repeat: no-repeat;}
+#barra-pessoa-itemMenu-bg{float:left;height:30px;text-align:center;line-height:32px;background-image:url(../../images/pmrg-barra-pessoa-itemMenu-bg.gif);}
+#barra-pessoa-itemMenu-dir{float:left;width:5px;height:30px;background-image:url(../../images/pmrg-barra-pessoa-itemMenu-dir.gif);background-repeat: no-repeat;display:block;}
+/*@@@@ Module - Login @@@@*/
+
+
+/***** Module - Painel_eletronico(Marquee) *****/
+#painel-eletronico *{margin:0; font-weight:bold;}
+#painel-eletronico { background: url("../../images/pmrg-coluna-esq-bg2.gif") repeat-x scroll 0px -30px transparent;width:100%;height:30px;border:1px solid #4C4C4C;display:block;font-family:Arial;font-size:.75em;margin:10px 0; -moz-border-radius:15px 15px;}
+#painel-eletronico div{width:98%;display:block;float:left;position:relative;overflow:hidden;}
+#painel-eletronico div ul.marquee {display:block; padding:0; margin:0; list-style:none; line-height:1; left:15px; position:relative; overflow:hidden; height:30px;}
+#painel-eletronico div ul.marquee li {position:absolute; top:-999em; left:0; display:block; white-space:nowrap; padding:7px 5px; color:#1F527B;}
+#painel-eletronico div ul.marquee li b {color:#E67817;}
+#painel-eletronico div ul.marquee li A{text-decoration:none;color:#1F527B;}
+#painel-eletronico div ul.marquee li A:hover{text-decoration:underline;color:#0D3059}
+/*@@@@ Module - Painel_eletronico(Marquee) @@@@*/
+
+
+/*#### Menu / Esquerda ####*/
+#coluna-esq{float:left;width:200px}
+#coluna-esq ul.menu li{width:199px;border-right:1px solid #bfbfbf}
+#coluna-esq ul.menu li a.item{display:block;height:30px;font-weight:bold;color:#004f86;text-decoration:none;line-height:30px;background:url(../../images/pmrg-coluna-esq-bg2.gif) repeat-x 0 -30px}
+#coluna-esq ul.menu li a.item:hover{background-position: 0 0}
+#banners-esq{width:180px;margin:0 10px}/*???*/
+#banners-esq img{width:180px}/*???*/
+	/***** Module - Menu *****/
+#coluna-esq ul.menu li img{float:left;margin:0 5px}
+#coluna-esq ul.menu li ul.submenu{display:none;background-color:#f9f9f9}
+#coluna-esq ul.menu li ul.submenu.selected{display:block}
+#coluna-esq ul.menu li ul.submenu li{width:195px;border-right:0;border-left:4px solid #bfbfbf;border-bottom:1px dashed #bfbfbf}
+#coluna-esq ul.menu li ul.submenu li.ultimo{border-bottom:1px solid #bfbfbf}
+#coluna-esq ul.menu li ul.submenu li a.subitem{display:block;width:190px;height:24px;line-height:24px;font-weight:bold;color:#e77817;text-decoration:none;font-size:11px;padding-left:5px}
+#coluna-esq ul.menu li ul.submenu li.ultimo a.subitem{color:#84c225 !important}
+	/*@@@@ Module - Menu @@@@*/
+	/***** Module - Esquerda *****/
+#coluna-esq #lista-esq {margin-left:16px;padding-top:5px}
+#coluna-esq #lista-esq li{margin-top:10px}
+#coluna-esq #lista-esq li, #coluna-esq #lista-esq li a, #coluna-esq #lista-esq li a img{display:block;width:166px;height:126px;line-height:126px;text-align:center;overflow:hidden;font-weight:bold;background-color:#f5f5f5;color:#bfbfbf}
+#coluna-esq #lista-esq li a img{width:160px;height:120px;line-height:120px;border:3px solid #bfbfbf}
+#coluna-esq #lista-esq li a:hover{color:#004f86;text-decoration:none;background-color:#e4f4ff}
+#coluna-esq #lista-esq li a:hover img{border-color:#004f86;color:#004f86;background-color:#e4f4ff}
+	/*@@@@ Module - Esquerda @@@@*/
+/*#### Menu / Esquerda ####*/
+
+
+/***** Module - Lateral(Coluna Direita) *****/
+#coluna-dir{float:right;width:200px;margin-right:-200px}
+#coluna-dir ul{margin-left:8px;margin-bottom:10px}
+#coluna-dir ul li{margin-top:10px}
+#coluna-dir ul li, #coluna-dir ul li a, #coluna-dir ul li a img{display:block;width:166px;height:126px;line-height:126px;text-align:center;overflow:hidden;font-weight:bold;background-color:#f5f5f5;color:#bfbfbf}
+#coluna-dir ul li a img{width:160px;height:120px;line-height:120px;border:3px solid #bfbfbf}
+#coluna-dir ul li a:hover{color:#004f86;text-decoration:none;background-color:#e4f4ff}
+#coluna-dir ul li a:hover img{border-color:#004f86;color:#004f86;background-color:#e4f4ff}
+/*@@@@ Module - Lateral(Coluna Direita) @@@@*/
+
+
+/***** Module - Propaganda(Banner) *****/
+#propaganda{position:absolute; display:none; z-index:99999; width:565px; height:140px; margin:0px; padding:0px; left:-575px; top:-150px; visibility:hidden;}
+#propaganda a{width: 565px; height: 140px; margin: 0pt; padding: 0pt; display: table; position: absolute; top: 0px; left: 0px;}
+#propaganda div{position:absolute; top:5px; right:5px; width:30px; height:30px; display:block; cursor:pointer;}
+/*@@@@ Module - Propaganda(Banner) @@@@*/
+
+
+/***** Module - Rodapé *****/
+#rodape{width:100%;height:69px;background:url(../../images/pmrg-rodape-bg.gif) repeat-x;text-align:center}
+#rodape-pmrg{width:295px;height:69px;margin:0 auto}
+#rodape-pmrg *{font-family:Verdana,Arial,Helvetica,sans-serif;color:#464646;text-align:center;font-size:11px}
+#rodape-pmrg a{position:absolute;width:295px;height:69px;display:block;z-index:2;background:url(../../images/blank.gif)}
+#rodape-pmrg-titulo{float:left;width:295px;height:69px}
+#rodape-pmrg-titulo h4{font-size:13px;font-weight:bold;margin:15px 0 3px 0}
+#rodape-elefanti{width:164px;height:69px;margin-top:-69px;float:right}
+#rodape-elefanti img{margin-top:9px}
+/*@@@@ Module - Rodapé @@@@*/
+
+
+/*/////////////////////////// - INCLUDES - ///////////////////////////////////*/
+
+
+/*@@@@ Include Captcha css @@@@*/
+#captcha-label{float:left; width:205px;}
+#captcha-div{float:left; width:280px;}
+#captcha-btns{float:left; width:18px; height:32px;}
+#captcha-btns img:hover{cursor:pointer;}
+#captcha-imagem{float:left; margin-left:10px;}
+/*@@@@ Include Captcha css @@@@*/
+
+
+
+
+

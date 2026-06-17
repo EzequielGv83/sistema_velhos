@@ -1,0 +1,287 @@
+/*
+CORES DA LOGO
+azul    : #004f86
+verde   : #84c225
+laranja : #e77817
+*/
+*{font:normal normal normal 12px Arial,Helvetica,sans-serif;color:#464646;letter-spacing:0;margin:0;padding:0;border:0;border-collapse:collapse;border-spacing:0;list-style:none;text-decoration:none;text-align:left;z-index:1}
+html,body{background-color:#fff}/*html,body{background:url("../../images/fundofalsoprefeitura.png") no-repeat;}*/
+body{min-width:960px}
+#body{width:auto;overflow:hidden}
+label{cursor:pointer}
+p{line-height:1.5em;text-align:justify;text-indent:20px;padding-bottom:10px}
+p.center{text-align:center;text-indent:0}
+p.ultimo{padding-bottom:0}
+a,a:visited,a:link,a:active{color:#e77817;text-decoration:none;cursor:pointer;font-weight:bold}
+a:hover{color:#e77817;text-decoration:underline}
+h1{font:26px "Times New Roman",Times,serif;color:#84c225;letter-spacing:0.5px}
+h2{font:20px "Times New Roman",Times,serif;color:#004f86;letter-spacing:0.5px}
+h3{font:14px "Times New Roman",Times,serif;color:#004f86;letter-spacing:0.5px;font-weight:bold}
+h4{font-size:13px;font-weight:bold;color:#000}
+h5{font-weight:bold;color:#000;font-variant:small-caps}
+.font_login {font-size:9px; font-weight:bold; }
+h1 a{font:26px "Times New Roman",Times,serif;color:#84c225 !important;letter-spacing:0.5px;font-weight:normal !important}
+h2 a{font:20px "Times New Roman",Times,serif;color:#004f86 !important;letter-spacing:0.5px;font-weight:normal !important}
+h3 a{font:14px "Times New Roman",Times,serif;color:#004f86 !important;letter-spacing:0.5px}
+h4 a{font-size:14px;color:#000 !important}
+h5 a{font-weight:bold;font-variant:small-caps;color:#000 !important}
+
+.b{font-weight:bold}
+.i{font-style:italic}
+.u{text-decoration:underline}
+.clr{clear:both}
+.clr-l{clear:left}
+.clr-r{clear:right}
+.flt-l{float:left}
+.flt-r{float:right}
+.show{display:block}
+.hidden{display:none}
+.linha{width:100%;border-bottom:1px solid #bfbfbf;clear:both;height:30px}
+
+/*////////////////////////////////////////////////////////////////////////////*/
+
+#container-externo{background:#fff;overflow:hidden}
+#container-interno{float:left;width:100%;margin-left:-200px}
+
+#corpo{border-left:200px solid #fff;border-right:200px solid #fff}
+#corpo-mg{min-width:590px;width:100%}/*min-width:575px;*/
+
+#conteudo{float:right;background:#fff;margin-right:-200px;width:100%}
+#conteudo-mg{margin:0 20px; min-height:320px;}
+
+/*#barra-topo-conteudo{width:100%;height:45px;background: url(../../images/bg_body_blu.gif) repeat-x;}*/
+#barra-topo-conteudo{width:100%;height:45px;background: white repeat-x;}
+
+#barra-data{float:right;line-height:45px;}
+#barra-data h5{text-align:center; margin-right:7px}/*line-height:10px; margin-top:6px;*/
+
+#barra-avisos{display:block;width:100%;background-color:#fbdcdc;border:1px solid #c31111;margin-bottom:10px}
+#barra-avisos legend{color:#c31111;font-weight:bold;font-variant:small-caps;margin-left:10px;padding:0 3px}
+#barra-avisos ul{padding:5px 0}
+#barra-avisos li{background:url(../../images/pmrg-bullet-trans-vermelho.gif) no-repeat 10px 0.6em;padding:5px 10px 5px 22px;color:#c31111}
+
+#barra-avisos-pauta{display:block;width:100%;background-color:#e4f4ff;border:1px solid #004f86;margin-bottom:10px}
+#barra-avisos-pauta legend{color:#004f86;font-weight:bold;font-variant:small-caps;margin-left:10px;padding:0 3px}
+#barra-avisos-pauta ul{padding:5px 0}
+#barra-avisos-pauta li{background:url(../../images/pmrg-bullet-trans.gif) no-repeat 10px 0.6em;padding:5px 10px 5px 22px;color:#004f86}
+
+* html #conteudo{position:relative}
+* html #coluna-esq{position:relative}
+* html #coluna-dir{position:relative}
+
+.titulo-secao{padding:3px 0;border-bottom:4px solid #bfbfbf;background-color:#f5f5f5}
+.titulo-secao div{text-align:center;width:40px;height:35px;float:left;font-size:10px;font-weight:bold;border-right:1px solid #bfbfbf;margin-right:8px;line-height:15px}
+.titulo-secao h1{line-height:35px;margin-left:10px}
+
+.paginacao-lista{float:right;margin-right:5px}
+.paginacao-lista li{width:35px;height:20px;background-color:#fff;border:1px solid #bfbfbf;float:left;margin:3px;line-height:20px;text-align:center;font-weight:bold}
+.paginacao-lista li a{text-decoration:none !important;color:#84c225 !important;display:block;width:35px;height:20px;line-height:20px;text-align:center;font-weight:bold}
+.paginacao-lista li a:hover{background-color:#84c225 !important;border-color:#bfbfbf !important;color:#fff !important;font-weight:bold}
+.paginacao-lista li.selected{background-color:#fff;border-color:#fff;color:#84c225}
+
+.label{background-color:#f5f5f5;display:block;border-left:8px solid #004f86;height:30px;line-height:30px;padding-left:10px;color:#004f86;font-weight:bold}
+.botao{background:#f3f3f3 url(../../images/pmrg-coluna-esq-bg.gif) repeat-x;border:1px solid #bfbfbf;vertical-align:middle;padding:6px 0;text-align:center;font:normal normal bold 12px Arial,Helvetica,sans-serif;cursor:pointer;font-variant:small-caps}
+.botao:hover{background-image:url(../../images/pmrg-coluna-esq-bg-over.gif)}
+.text{background-color:#f5f5f5;background-repeat:no-repeat;background-position:4px center;vertical-align:middle;font-size:13px;color:#000;padding:6px 5px 6px 22px;border:1px solid #bfbfbf}
+.textarea{background-color:#f5f5f5 !important;background-repeat:no-repeat;background-position:right bottom;font-size:13px;color:#000;padding:5px;border:1px solid #bfbfbf;overflow:hidden}
+.textarea:focus, .textarea:hover, .text:focus, .text:hover{background-color:#e4f4ff !important;border-color:#004f86}
+.text-erro{background-color:#fbdcdc !important;border-color:#c31111 !important;font-style:italic;color:#c31111 !important}
+
+tr.linha-par{background-color:#fff}
+tr.linha-impar{background-color:#e4f4ff}
+
+.voltar-padrao{width:100%;margin-bottom:30px;overflow:hidden}
+.voltar-padrao h2{text-align:center}
+
+/* BOTÃO SIMPLES */
+.btn-simples{border:1px solid #000;text-align:center;padding:3px 5px;cursor:pointer;font-variant:small-caps;background-color:#fff;color:#000 !important;font-weight:normal !important}
+.btn-simples:hover{background-color:#c1c1c1;text-decoration:none}
+
+/* BOTÃO ESPECIAL */
+.btn-especial a, .btn-especial button{display:block;float:left;margin:0 7px 0 0;background-color:#f5f5f5;border:1px solid #dedede;border-top:1px solid #eee;border-left:1px solid #eee;font-size:100%;line-height:130%;text-decoration:none;font-weight:bold;color:#565656;cursor:pointer;padding:5px 10px 6px 7px; /* Links */}
+.btn-especial button{width:auto;overflow:visible;padding:4px 10px 3px 7px; /* IE6 */}
+.btn-especial button[type]{padding:5px 10px 5px 7px; /* Firefox */line-height:17px; /* Safari */}
+*:first-child+html button[type]{padding:4px 10px 3px 7px; /* IE7 */}
+.btn-especial button img, .btn-especial a img{margin:0 3px -3px 0 !important;padding:0;border:none;width:16px;height:16px;}
+.btn-especial a:hover{text-decoration:none}
+
+/* BOTÃO ESPECIAL PADRÃO */
+button:hover, .btn-especial a:hover{background-color:#dff4ff;border:1px solid #c2e1ef;color:#336699;}
+.btn-especial a:active{background-color:#6299c5;border:1px solid #6299c5;color:#fff}
+
+/* BOTÃO ESPECIAL VERDE */
+button.verde, .btn-especial a.verde{color:#02911b}
+.btn-especial a.verde:hover, button.verde:hover{background-color:#e6efc2;border:1px solid #02911b;color:#02911b}
+.btn-especial a.verde:active{background-color:#02911b;border:1px solid #02911b;color:#fff}
+
+/* BOTÃO ESPECIAL AMARELO */
+button.amarelo, .btn-especial a.amarelo{color:#d69200}
+.btn-especial a.amarelo:hover, button.amarelo:hover{background-color:#f8eed8;border:1px solid #d69200;color:#d69200}
+.btn-especial a.amarelo:active{background-color:#d69200;border:1px solid #d69200;color:#fff}
+
+/* BOTÃO ESPECIAL VERMELHO */
+.btn-especial a.vermelho, button.vermelho{color:#a30000}
+.btn-especial a.vermelho:hover, button.vermelho:hover{background-color:#fbe3e4;border:1px solid #a30000;color:#a30000}
+.btn-especial a.vermelho:active{background-color:#a30000;border:1px solid #a30000;color:#fff}
+
+/* BOTÃO ESPECIAL AZUL */
+.btn-especial a.azul, button.azul{color:#1e37ff}
+.btn-especial a.azul:hover, button.azul:hover{background-color:#d9e6f7;border:1px solid #1e37ff;color:#1e37ff}
+.btn-especial a.azul:active{background-color:#1e37ff;border:1px solid #1e37ff;color:#fff}
+
+/* BOTÃO ESPECIAL CINZA */
+.btn-especial a.cinza, button.cinza{color:#646464}
+.btn-especial a.cinza:hover, button.cinza:hover{background-color:#c1c1c1;border:1px solid #646464;color:#646464}
+.btn-especial a.cinza:active{background-color:#646464;border:1px solid #646464;color:#fff}
+
+
+
+/*/////////////////////////// - INCLUDES - ///////////////////////////////////*/
+
+
+/*@@@@ Include Captcha css @@@@*/
+#captcha-label{float:left; width:205px;}
+#captcha-div{float:left; width:280px;}
+#captcha-btns{float:left; width:18px; height:32px;}
+#captcha-btns img:hover{cursor:pointer;}
+#captcha-imagem{float:left; margin-left:10px;}
+/*@@@@ Include Captcha css @@@@*/
+
+
+
+/*/////////////////////////// - MODULES - ////////////////////////////////////*/
+
+
+/***** Module - Barra *****/
+#barra-pmrg{width:100%;height:54px;background:url(../../images/pmrg-barra-bg.gif) repeat-x;text-align:center}
+#barra-pmrg-centro{width:578px;height:54px;margin:0 auto}
+#barra-pmrg-logo{width:197px;height:54px;float:left;display:none}
+#barra-pmrg-select{width:272px;height:54px;float:left}
+#barra-pmrg-select select{width:228px;height:21px;border:1px solid #cbced7;margin:16px 0 0 10px;float:left}
+#barra-pmrg-select input{width:22px;height:22px;margin:15px 8px 0 0;float:right}
+#barra-pmrg-destaques{width:306px;height:54px;float:left}
+#barra-pmrg-destaques ul li{width:70px;height:40px;float:left;border:1px solid #c8c8c8;margin:5px 2px;background-color:#c8c8c8}
+#barra-pmrg-destaques ul li a{display:block;width:70px;height:40px;font:normal normal bold 12px Arial,Helvetica,sans-serif;color:#000;text-decoration:none;text-align:center;line-height:20px}
+#barra-pmrg-destaques ul li.destaque-verde{background:url(../../images/pmrg-barra-destaque-verde.gif) repeat-x}
+#barra-pmrg-destaques ul li.destaque-verde a{color:#fff}
+#barra-pmrg-destaques ul li.destaque-verde a:hover{background-color:#1a984d}
+#barra-pmrg-destaques ul li.destaque-laranja{background:url(../../images/pmrg-barra-destaque-laranja.gif) repeat-x}
+#barra-pmrg-destaques ul li.destaque-laranja a{color:#000}
+#barra-pmrg-destaques ul li.destaque-laranja a:hover{background-color:#e67419}
+#barra-pmrg-destaques ul li.destaque-azul{background:url(../../images/pmrg-barra-destaque-azul.gif) repeat-x}
+#barra-pmrg-destaques ul li.destaque-azul a{color:#000}
+#barra-pmrg-destaques ul li.destaque-azul a:hover{background-color:#3088ed}
+#barra-pmrg-destaques ul li.destaque-branco{background:url(../../images/pmrg-barra-destaque-branco.gif) repeat-x}
+#barra-pmrg-destaques ul li.destaque-branco a{color:#bc0000}
+#barra-pmrg-destaques ul li.destaque-branco a:hover{background-color:#e4e4e4}
+/*@@@@ Module - Barra @@@@*/
+
+
+/***** Module - Cabeçalho *****/
+#cabecalho{width:100%;height:150px;border-bottom:5px solid #004f86;background:url(../../images/pmrg-cabecalho-bg.gif) repeat-x}
+#cabecalho-logo{width:197px;height:150px;float:left;background:url(../../images/pmrg-cabecalho-logo.jpg) no-repeat;border-right:3px solid #004f86}
+#cabecalho-foto{width:571px;height:150px;float:left}/*width:648px;*/
+#cabecalho-foto img{width:571px;height:150px}/*width:648px;*/
+#cabecalho-foto-legenda{width:561px;height:20px;line-height:20px;font-size:13px;color:#fff;font-weight:bold;margin-top:-23px;text-align:right}/*width:638px;*/
+#cabecalho-extra{width:100%;height:150px;background:url(../../images/pmrg-cabecalho-bg-extra.gif) no-repeat 795px 0}/*870px 0*/
+#cabecalho-paginas{width:24px;height:150px;float:left;background-color:#fff}
+#cabecalho-paginas ul{margin-top:2px}
+#cabecalho-paginas ul li{color:#84c225;background-color:#e9e9e9;width:20px;height:20px;line-height:20px;text-align:center;cursor:pointer;font-weight:bold;font-size:10px;margin:1px 0 0 2px}
+#cabecalho-paginas ul li.selected{color:#e9e9e9;background-color:#84c225;cursor:default}
+#cabecalho-foto .container-foto{position:absolute;width:648px;height:150px;display:none}
+#cabecalho-foto .selected{z-index:2;display:block}
+/*@@@@ Module - Cabeçalho @@@@*/
+
+
+/***** Module - Login *****/
+#barra-login{float:left;}
+#login-componente{float:left;margin-left:3px;margin-top:11px;line-height:10px;}
+#login-componente h6{height:15px;}
+#login-usuario{width:114px !important;background-image:url(../../images/pmrg-bg-cpf.gif)}
+#login-senha{width:70px !important; margin:0;background-image:url(../../images/pmrg-bg-senha2.gif)}
+h6 a{font-size:9px !important;}
+h6 a:hover{font-size:9px !important;}
+
+#barra-pessoa-menu{margin:0px; border:0px;}
+#barra-pessoa-itemMenu{float:left;height:30px;padding-left:17px;background-image:url(../../images/pmrg-barra-pessoa-itemMenu-esq.gif);background-repeat: no-repeat;}
+#barra-pessoa-itemMenu-bg{float:left;height:30px;text-align:center;line-height:32px;background-image:url(../../images/pmrg-barra-pessoa-itemMenu-bg.gif);}
+#barra-pessoa-itemMenu-dir{float:left;width:5px;height:30px;background-image:url(../../images/pmrg-barra-pessoa-itemMenu-dir.gif);background-repeat: no-repeat;display:block;}
+
+/**/
+#deslogado-conteudo{width:100%;margin-bottom:30px;border-top:1px solid #bfbfbf;text-align:center;}
+#deslogado-div{height:270px;width:550px;margin:0 auto;text-align:center;}
+#requisito{background-color:#fbdcdc;border:1px solid #c31111;color:#c31111;width:460px;margin:0 auto 10px auto;text-align:center;line-height:25px;font-style:italic;}
+/*@@@@ Module - Login @@@@*/
+
+
+/***** Module - Painel_eletronico(Marquee) *****/
+#painel-eletronico *{margin:0; font-weight:bold;}
+#painel-eletronico { background: url("../../images/pmrg-coluna-esq-bg2.gif") repeat-x scroll 0px -30px transparent;width:100%;height:30px;border:1px solid #4C4C4C;display:block;font-family:Arial;font-size:.75em;margin:10px 0; -moz-border-radius:15px 15px;}
+#painel-eletronico div{width:98%;display:block;float:left;position:relative;overflow:hidden;}
+#painel-eletronico div ul.marquee {display:block; padding:0; margin:0; list-style:none; line-height:1; left:15px; position:relative; overflow:hidden; height:30px;}
+#painel-eletronico div ul.marquee li {position:absolute; top:-999em; left:0; display:block; white-space:nowrap; padding:7px 5px; color:#1F527B;}
+#painel-eletronico div ul.marquee li b {color:#E67817;}
+#painel-eletronico div ul.marquee li A{text-decoration:none;color:#1F527B;}
+#painel-eletronico div ul.marquee li A:hover{text-decoration:underline;color:#0D3059}
+/*@@@@ Module - Painel_eletronico(Marquee) @@@@*/
+
+
+/*#### Menu / Esquerda ####*/
+#coluna-esq{float:left;width:200px}
+#coluna-esq ul.menu li{width:199px;border-right:1px solid #bfbfbf}
+#coluna-esq ul.menu li a.item{display:block;height:30px;font-weight:bold;color:#004f86;text-decoration:none;line-height:30px;background:url(../../images/pmrg-coluna-esq-bg2.gif) repeat-x 0 -30px}
+#coluna-esq ul.menu li a.item:hover{background-position: 0 0}
+#banners-esq{width:180px;margin:0 10px}/*???*/
+#banners-esq img{width:180px}/*???*/
+	/***** Module - Menu *****/
+#coluna-esq ul.menu li img{float:left;margin:0 5px}
+#coluna-esq ul.menu li ul.submenu{display:none;background-color:#f9f9f9}
+#coluna-esq ul.menu li ul.submenu.selected{display:block}
+#coluna-esq ul.menu li ul.submenu li{width:195px;border-right:0;border-left:4px solid #bfbfbf;border-bottom:1px dashed #bfbfbf}
+#coluna-esq ul.menu li ul.submenu li.ultimo{border-bottom:1px solid #bfbfbf}
+#coluna-esq ul.menu li ul.submenu li a.subitem{display:block;width:190px;height:24px;line-height:24px;font-weight:bold;color:#e77817;text-decoration:none;font-size:11px;padding-left:5px}
+#coluna-esq ul.menu li ul.submenu li.ultimo a.subitem{color:#84c225 !important}
+	/*@@@@ Module - Menu @@@@*/
+	/***** Module - Esquerda *****/
+#coluna-esq #lista-esq {margin-left:16px;padding-top:5px}
+#coluna-esq #lista-esq li{margin-top:10px}
+#coluna-esq #lista-esq li, #coluna-esq #lista-esq li a, #coluna-esq #lista-esq li a img{display:block;width:166px;height:126px;line-height:126px;text-align:center;overflow:hidden;font-weight:bold;background-color:#f5f5f5;color:#bfbfbf}
+#coluna-esq #lista-esq li a img{width:160px;height:120px;line-height:120px;border:3px solid #bfbfbf}
+#coluna-esq #lista-esq li a:hover{color:#004f86;text-decoration:none;background-color:#e4f4ff}
+#coluna-esq #lista-esq li a:hover img{border-color:#004f86;color:#004f86;background-color:#e4f4ff}
+	/*@@@@ Module - Esquerda @@@@*/
+/*#### Menu / Esquerda ####*/
+
+
+/***** Module - Lateral(Coluna Direita) *****/
+#coluna-dir{float:right;width:200px;margin-right:-200px}
+#coluna-dir ul{margin-left:8px;margin-bottom:10px}
+#coluna-dir ul li{margin-top:10px}
+#coluna-dir ul li, #coluna-dir ul li a, #coluna-dir ul li a img{display:block;width:166px;height:126px;line-height:126px;text-align:center;overflow:hidden;font-weight:bold;background-color:#f5f5f5;color:#bfbfbf}
+#coluna-dir ul li a img{width:160px;height:120px;line-height:120px;border:3px solid #bfbfbf}
+#coluna-dir ul li a:hover{color:#004f86;text-decoration:none;background-color:#e4f4ff}
+#coluna-dir ul li a:hover img{border-color:#004f86;color:#004f86;background-color:#e4f4ff}
+/*@@@@ Module - Lateral(Coluna Direita) @@@@*/
+
+
+/***** Module - Propaganda(Banner) *****/
+#propaganda{position:absolute; display:none; z-index:99999; width:565px; height:140px; margin:0px; padding:0px; left:-575px; top:-150px; visibility:hidden;}
+#propaganda a{width: 565px; height: 140px; margin: 0pt; padding: 0pt; display: table; position: absolute; top: 0px; left: 0px;}
+#propaganda div{position:absolute; top:5px; right:5px; width:30px; height:30px; display:block; cursor:pointer;}
+/*@@@@ Module - Propaganda(Banner) @@@@*/
+
+
+/***** Module - Rodapé *****/
+#rodape{width:100%;height:69px;background:url(../../images/pmrg-rodape-bg.gif) repeat-x;text-align:center}
+#rodape-pmrg{width:295px;height:69px;margin:0 auto}
+#rodape-pmrg *{font-family:Verdana,Arial,Helvetica,sans-serif;color:#464646;text-align:center;font-size:11px}
+#rodape-pmrg a{position:absolute;width:295px;height:69px;display:block;z-index:2;background:url(../../images/blank.gif)}
+#rodape-pmrg-titulo{float:left;width:295px;height:69px}
+#rodape-pmrg-titulo h4{font-size:13px;font-weight:bold;margin:15px 0 3px 0}
+#rodape-elefanti{width:164px;height:69px;margin-top:-69px;float:right}
+#rodape-elefanti img{margin-top:9px}
+/*@@@@ Module - Rodapé @@@@*/
+
+
+
+
